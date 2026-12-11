@@ -1,0 +1,17 @@
+[project]
+name = "overwatch-2-loader"
+version = "0.3.0"
+description = "Sample preset printer for Overwatch 2"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+overwatch-2-loader = "overwatch_2_loader.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# 39mv-a1d5
